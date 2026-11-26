@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/championswimmer/pi-cache-graph/main/assets/icon.png" width="44" height="44" align="absmiddle" alt=""> pi-cache-graph
+![pi-cache-graph](https://raw.githubusercontent.com/championswimmer/pi-cache-graph/main/assets/banner.png)
 
 [![npm version](https://img.shields.io/npm/v/pi-cache-graph.svg)](https://www.npmjs.com/package/pi-cache-graph)
 [![npm downloads](https://img.shields.io/npm/dt/pi-cache-graph.svg)](https://www.npmjs.com/package/pi-cache-graph)
@@ -7,25 +7,70 @@ A project-local [pi](https://github.com/mariozechner/pi) extension that adds cac
 
 This extension was built primarily to add **observability to the [pi-context-prune](https://github.com/championswimmer/pi-context-prune) extension** — which compacts the session context to keep token usage down. `pi-cache-graph` lets you see in real time how effectively the cache is being used and how pruning affects cache hit rates over a session.
 
+## Install
+
+```bash
+pi install npm:pi-cache-graph
+```
+
+### From npm
+
+Or add it to your pi settings manually in `.pi/settings.json`:
+
+```json
+{
+  "packages": [
+    "pi-cache-graph"
+  ]
+}
+```
+
+Once installed, the `/cache` commands are available in any pi session.
+
+### From local source (development)
+
+Clone the repo and run pi with this extension directly:
+
+```bash
+git clone https://github.com/championswimmer/pi-cache-graph.git
+cd pi-cache-graph
+npm install
+pi -e .
+```
+
+Or install the local path into pi:
+
+```bash
+pi install /path/to/pi-cache-graph
+```
+
+Or add it to `.pi/settings.json`:
+
+```json
+{
+  "packages": [
+    "/path/to/pi-cache-graph"
+  ]
+}
+```
+
+## Why use it
+
+- See cache hit % per turn, cumulative, or as running token volumes, right inside pi.
+- Check how [pi-context-prune](https://github.com/championswimmer/pi-context-prune) affects cache hit rates over a session.
+- Compare the active branch against the whole session tree.
+- View per-agent graphs for subagents registered by [pi-subagent-manager](https://github.com/championswimmer/pi-subagent-manager).
+- Export the stats to CSV and chart them in Excel.
+
+## How to use
+
 ![pi-cache-graph screenshot](docs/screenshot.png)
-
-## Check out my other Pi extensions
-
-- [![pi-cache-graph](https://img.shields.io/badge/📊_pi--cache--graph-orange?style=flat-square)](https://github.com/championswimmer/pi-cache-graph) — Real-time prompt cache hit rates and token metrics.
-- [![pi-checklist](https://img.shields.io/badge/✅_pi--checklist-teal?style=flat-square)](https://github.com/championswimmer/pi-checklist) — Session task checklist with dependencies and a TUI renderer.
-- [![pi-context-decisions](https://img.shields.io/badge/🧠_pi--context--decisions-indigo?style=flat-square)](https://github.com/championswimmer/pi-context-decisions) — Selects relevant skills and optionally filters tools for each task.
-- [![pi-context-prune](https://img.shields.io/badge/✂️_pi--context--prune-green?style=flat-square)](https://github.com/championswimmer/pi-context-prune) — Prunes verbose tool outputs from context while preserving history.
-- [![pi-context-usage](https://img.shields.io/badge/🪟_pi--context--usage-purple?style=flat-square)](https://github.com/championswimmer/pi-context-usage) — Dot-grid visualization of context window token usage.
-- [![pi-gauge](https://img.shields.io/badge/⚡_pi--gauge-yellow?style=flat-square)](https://github.com/championswimmer/pi-gauge) — Live tokens/sec and TTFT in the status bar.
-- [![pi-subagent-manager](https://img.shields.io/badge/🤖_pi--subagent--manager-blue?style=flat-square)](https://github.com/championswimmer/pi-subagent-manager) — Delegate work to parallel subagents and monitor their progress.
 
 Adds cache inspection commands:
 
 - `/cache graph` — shows cache hit % over time for assistant turns across the current session timeline
 - `/cache stats` — shows per-message token/cache breakdown for assistant messages across the whole session tree, plus cumulative totals
 - `/cache export` — writes the same stats data to `session-name.csv` at the project root
-
-## Commands
 
 ### `/cache graph`
 Opens a TUI overlay with **three switchable views**:
@@ -78,53 +123,6 @@ Writes a CSV to the project root:
 - contains summary rows plus the per-message rows shown in `/cache stats`
 - can be opened in Excel to build graphs from the exported columns
 
-## Install from npm
-
-Install globally via pi:
-
-```bash
-pi install pi-cache-graph
-```
-
-Or add it to your pi settings manually in `.pi/settings.json`:
-
-```json
-{
-  "packages": [
-    "pi-cache-graph"
-  ]
-}
-```
-
-Once installed, the `/cache` commands are available in any pi session.
-
-## Install from local source (development)
-
-Clone the repo and run pi with this extension directly:
-
-```bash
-git clone https://github.com/championswimmer/pi-cache-graph.git
-cd pi-cache-graph
-npm install
-pi -e .
-```
-
-Or install the local path into pi:
-
-```bash
-pi install /path/to/pi-cache-graph
-```
-
-Or add it to `.pi/settings.json`:
-
-```json
-{
-  "packages": [
-    "/path/to/pi-cache-graph"
-  ]
-}
-```
-
 ## Development
 
 ```bash
@@ -158,3 +156,13 @@ The release flow bumps the version, creates the release tag, pushes `main` plus 
 - `src/render-utils.ts` — shared rendering helpers
 - `src/export.ts` — CSV export logic
 - `src/types.ts` — shared TypeScript interfaces
+
+## Check out my other Pi extensions
+
+- [![pi-cache-graph](https://img.shields.io/badge/📊_pi--cache--graph-orange?style=flat-square)](https://github.com/championswimmer/pi-cache-graph) — Real-time prompt cache hit rates and token metrics.
+- [![pi-checklist](https://img.shields.io/badge/✅_pi--checklist-teal?style=flat-square)](https://github.com/championswimmer/pi-checklist) — Session task checklist with dependencies and a TUI renderer.
+- [![pi-context-decisions](https://img.shields.io/badge/🧠_pi--context--decisions-indigo?style=flat-square)](https://github.com/championswimmer/pi-context-decisions) — Selects relevant skills and optionally filters tools for each task.
+- [![pi-context-prune](https://img.shields.io/badge/✂️_pi--context--prune-green?style=flat-square)](https://github.com/championswimmer/pi-context-prune) — Prunes verbose tool outputs from context while preserving history.
+- [![pi-context-usage](https://img.shields.io/badge/🪟_pi--context--usage-purple?style=flat-square)](https://github.com/championswimmer/pi-context-usage) — Dot-grid visualization of context window token usage.
+- [![pi-gauge](https://img.shields.io/badge/⚡_pi--gauge-yellow?style=flat-square)](https://github.com/championswimmer/pi-gauge) — Live tokens/sec and TTFT in the status bar.
+- [![pi-subagent-manager](https://img.shields.io/badge/🤖_pi--subagent--manager-blue?style=flat-square)](https://github.com/championswimmer/pi-subagent-manager) — Delegate work to parallel subagents and monitor their progress.
