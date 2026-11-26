@@ -6,7 +6,8 @@
   "pi": {
     "extensions": [
       "./index.ts"
-    ]
+    ],
+    "image": "https://raw.githubusercontent.com/championswimmer/pi-cache-graph/main/assets/banner.png"
   },
   "scripts": {
     "dev": "pi -e .",

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB347"/><stop offset="1" stop-color="#E8481C"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1A1423"/><stop offset="1" stop-color="#0D0A12"/></linearGradient>
+<radialGradient id="glow" cx=".2" cy=".5" r=".6"><stop offset="0" stop-color="#E8481C" stop-opacity=".28"/><stop offset="1" stop-color="#E8481C" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#glow)"/>
+<g transform="translate(100 115) scale(.77)"><rect width="512" height="512" rx="112" fill="url(#g)"/><g transform="translate(0 -2)"><g>
+<rect x="92" y="300" width="64" height="100" rx="16" fill="#fff" fill-opacity=".42"/>
+<rect x="92" y="352" width="64" height="48" rx="16" fill="#fff"/><rect x="92" y="352" width="64" height="20" fill="#fff"/>
+<rect x="184" y="240" width="64" height="160" rx="16" fill="#fff" fill-opacity=".42"/>
+<rect x="184" y="316" width="64" height="84" rx="16" fill="#fff"/><rect x="184" y="316" width="64" height="20" fill="#fff"/>
+<rect x="276" y="176" width="64" height="224" rx="16" fill="#fff" fill-opacity=".42"/>
+<rect x="276" y="268" width="64" height="132" rx="16" fill="#fff"/><rect x="276" y="268" width="64" height="20" fill="#fff"/>
+<rect x="368" y="108" width="64" height="292" rx="16" fill="#fff" fill-opacity=".42"/>
+<rect x="368" y="210" width="64" height="190" rx="16" fill="#fff"/><rect x="368" y="210" width="64" height="20" fill="#fff"/>
+</g></g></g>
+<text x="580" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="72" fill="#FFFFFF">pi-cache-graph</text>
+<rect x="584" y="340" width="72" height="6" rx="3" fill="#FFB347"/>
+<text x="582" y="405" font-family="Inter, Helvetica, Arial, sans-serif" font-size="36" fill="#E6DFF0">Prompt cache hit rates, graphed.</text>
+</svg>
