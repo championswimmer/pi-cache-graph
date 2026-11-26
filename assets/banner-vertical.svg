@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+<defs>
+<clipPath id="c"><rect width="512" height="512" rx="88"/></clipPath>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F1BE58" stop-opacity="0.18"/><stop offset="1" stop-color="#F1BE58" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F1BE58" stop-opacity="0.07"/><stop offset="1" stop-color="#F1BE58" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0V40M0 40H40" stroke="#fff" stroke-opacity="0.035" fill="none"/></pattern>
+</defs>
+<rect width="1080" height="1920" fill="#0d1116"/>
+<rect width="1080" height="1920" fill="url(#grid)"/>
+<circle cx="540" cy="1750" r="600" fill="url(#glow2)"/>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+<rect x="436" y="156" width="16" height="16" fill="#F1BE58" shape-rendering="crispEdges"/>
+<text x="466" y="173" font-family="Departure Mono, 'DejaVu Sans Mono', monospace" font-size="26" fill="#757d89">pi extension</text>
+<g stroke="#757d89" stroke-width="2" fill="none" shape-rendering="crispEdges"><path d="M960 60H1008V108M984 60V84M960 72H1008"/></g>
+<circle cx="540" cy="500" r="420" fill="url(#glow)"/>
+<rect x="338" y="298" width="440" height="440" rx="76" fill="#212730" stroke="#495059" stroke-width="2"/>
+<g transform="translate(320 280) scale(0.859375)">
+<rect width="512" height="512" rx="88" fill="#161d27"/>
+<g clip-path="url(#c)" stroke="#fff" stroke-opacity="0.04" shape-rendering="crispEdges"><path d="M32 0V512M0 32H512"/><path d="M64 0V512M0 64H512"/><path d="M96 0V512M0 96H512"/><path d="M128 0V512M0 128H512"/><path d="M160 0V512M0 160H512"/><path d="M192 0V512M0 192H512"/><path d="M224 0V512M0 224H512"/><path d="M256 0V512M0 256H512"/><path d="M288 0V512M0 288H512"/><path d="M320 0V512M0 320H512"/><path d="M352 0V512M0 352H512"/><path d="M384 0V512M0 384H512"/><path d="M416 0V512M0 416H512"/><path d="M448 0V512M0 448H512"/><path d="M480 0V512M0 480H512"/></g>
+<rect x="6" y="6" width="500" height="500" rx="82" fill="none" stroke="#495059" stroke-width="2"/>
+<g stroke="#757d89" stroke-width="2" fill="none" shape-rendering="crispEdges"><path d="M28 48V28H48M484 48V28H464M28 464V484H48M484 464V484H464"/></g>
+<g shape-rendering="crispEdges"><rect x="88" y="328" width="66" height="72" fill="#F1BE58"/><rect x="88" y="280" width="66" height="48" fill="#495059"/><rect x="88" y="280" width="66" height="12" fill="#757d89"/><rect x="178" y="258" width="66" height="142" fill="#F1BE58"/><rect x="178" y="210" width="66" height="48" fill="#495059"/><rect x="178" y="210" width="66" height="12" fill="#757d89"/><rect x="268" y="198" width="66" height="202" fill="#F1BE58"/><rect x="268" y="150" width="66" height="48" fill="#495059"/><rect x="268" y="150" width="66" height="12" fill="#757d89"/><rect x="358" y="136" width="66" height="264" fill="#F1BE58"/><rect x="358" y="88" width="66" height="48" fill="#495059"/><rect x="358" y="88" width="66" height="12" fill="#757d89"/><rect x="88" y="400" width="336" height="24" fill="#757d89"/></g></g>
+<g stroke="#F1BE58" stroke-width="2" fill="none" shape-rendering="crispEdges"><path d="M296 276V256H316M764 256H784V276M296 740V760H316M764 760H784V740"/></g>
+<text x="128" y="850" font-family="Departure Mono, 'DejaVu Sans Mono', monospace" font-size="88" fill="#ebe7e4">pi-cache-graph</text>
+<rect x="916" y="780" width="34" height="84" fill="#F1BE58" shape-rendering="crispEdges"/>
+<text x="540" y="920" text-anchor="middle" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-weight="400" font-size="34" fill="#9fa4ab">Prompt-cache hit rates and token stats.</text>
+<rect x="72" y="990" width="936" height="530" rx="12" fill="#161d27" stroke="#495059" stroke-width="2"/>
+<path d="M72 1044H1008V1002a12 12 0 0 0 -12 -12H84a12 12 0 0 0 -12 12Z" fill="#212730"/>
+<line x1="72" y1="1044" x2="1008" y2="1044" stroke="#495059" stroke-width="2"/>
+<circle cx="102" cy="1017" r="7" fill="#e8704f"/><circle cx="128" cy="1017" r="7" fill="#e8993a"/><circle cx="154" cy="1017" r="7" fill="#5db87a"/>
+<text x="188" y="1025" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-weight="400" font-size="24" fill="#d5d8db">/cache graph  ·  per-turn (%)</text>
+<g font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="24" fill="#9fa4ab"><text x="92" y="1146">100%</text><text x="92" y="1432">0%</text></g>
+<g stroke="#495059" stroke-width="2" stroke-dasharray="4 6" shape-rendering="crispEdges"><line x1="160" y1="1130" x2="988" y2="1130"/><line x1="160" y1="1275" x2="988" y2="1275"/></g>
+<g shape-rendering="crispEdges"><rect x="170" y="1396" width="54" height="24" fill="#F1BE58" fill-opacity="0.85"/><rect x="170" y="1396" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="238" y="1362" width="54" height="58" fill="#F1BE58" fill-opacity="0.85"/><rect x="238" y="1362" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="306" y="1325" width="54" height="95" fill="#F1BE58" fill-opacity="0.85"/><rect x="306" y="1325" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="374" y="1285" width="54" height="135" fill="#F1BE58" fill-opacity="0.85"/><rect x="374" y="1285" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="442" y="1251" width="54" height="169" fill="#F1BE58" fill-opacity="0.85"/><rect x="442" y="1251" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="510" y="1225" width="54" height="195" fill="#F1BE58" fill-opacity="0.85"/><rect x="510" y="1225" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="578" y="1206" width="54" height="214" fill="#F1BE58" fill-opacity="0.85"/><rect x="578" y="1206" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="646" y="1185" width="54" height="235" fill="#F1BE58" fill-opacity="0.85"/><rect x="646" y="1185" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="714" y="1169" width="54" height="251" fill="#F1BE58" fill-opacity="0.85"/><rect x="714" y="1169" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="782" y="1159" width="54" height="261" fill="#F1BE58" fill-opacity="0.85"/><rect x="782" y="1159" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="850" y="1151" width="54" height="269" fill="#F1BE58" fill-opacity="0.85"/><rect x="850" y="1151" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/><rect x="918" y="1140" width="54" height="280" fill="#F1BE58" fill-opacity="1"/><rect x="918" y="1140" width="54" height="8" fill="#ebe7e4" fill-opacity="0.35"/></g>
+<line x1="160" y1="1420" x2="988" y2="1420" stroke="#757d89" stroke-width="2"/>
+<text x="92" y="1486" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-weight="400" font-size="24" fill="#F1BE58">hit%</text>
+<text x="160" y="1486" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-weight="400" font-size="24" fill="#9fa4ab">= cacheRead / (input+cacheRead+cacheWrite)</text>
+<text xml:space="preserve" x="540" y="1588" text-anchor="middle" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-weight="400" font-size="28"><tspan fill="#F1BE58">$</tspan><tspan fill="#9fa4ab"> </tspan><tspan fill="#9fa4ab">pi install npm:pi-cache-graph</tspan></text>
+<text x="540" y="1628" text-anchor="middle" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-weight="400" font-size="22" fill="#757d89">github.com/championswimmer/pi-cache-graph</text>
+</svg>
