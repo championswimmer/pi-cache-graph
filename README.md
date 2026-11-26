@@ -1,4 +1,4 @@
-# pi-cache-graph
+# <img src="https://raw.githubusercontent.com/championswimmer/pi-cache-graph/main/assets/icon.png" width="44" height="44" align="absmiddle" alt=""> pi-cache-graph
 
 [![npm version](https://img.shields.io/npm/v/pi-cache-graph.svg)](https://www.npmjs.com/package/pi-cache-graph)
 [![npm downloads](https://img.shields.io/npm/dt/pi-cache-graph.svg)](https://www.npmjs.com/package/pi-cache-graph)
