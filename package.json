@@ -7,14 +7,18 @@
     "extensions": [
       "./index.ts"
     ],
-    "image": "https://raw.githubusercontent.com/championswimmer/pi-cache-graph/main/assets/banner.png"
+    "image": "https://raw.githubusercontent.com/championswimmer/pi-cache-graph/main/assets/banner.png",
+    "changelogPath": "./CHANGELOG.txt"
   },
   "scripts": {
     "dev": "pi -e .",
     "check": "tsc --noEmit",
     "fixtures:generate": "node scripts/generate-fixtures.mjs",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "changelog:generate": "node scripts/generate-changelog.mjs --history-only",
+    "changelog:check": "node scripts/generate-changelog.mjs --history-only --check",
+    "version": "node scripts/generate-changelog.mjs && git add CHANGELOG.txt"
   },
   "keywords": [
     "pi-package",
@@ -43,6 +47,7 @@
   "files": [
     "src",
     "index.ts",
-    "tsconfig.json"
+    "tsconfig.json",
+    "CHANGELOG.txt"
   ]
 }
